@@ -24,6 +24,7 @@
             <button class="nav-tab" data-tab="photos">📸 Galleria Foto</button>
             <button class="nav-tab" data-tab="phrases">🗣️ Frasi Utili</button>
             <button class="nav-tab" data-tab="info">ℹ️ Info 2025</button>
+            <button class="nav-tab" data-tab="budget">💰 Budget</button>
         </div>
 
         <div id="progress-section">
@@ -45,7 +46,9 @@
 
             <div class="photo-gallery">
                 <div class="photo-card">
-                    <div class="photo-placeholder zagreb">🏰</div>
+                    <div class="photo-placeholder zagreb">
+                        <img src="https://picsum.photos/seed/zagreb1/400/300" alt="Chiesa di San Marco - Zagabria">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Chiesa di San Marco - Zagabria</div>
                         <div class="photo-description">Il tetto più instagrammabile d'Europa con gli stemmi colorati
@@ -55,7 +58,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder zagreb">🎨</div>
+                    <div class="photo-placeholder zagreb">
+                        <img src="https://picsum.photos/seed/zagreb2/400/300" alt="Gradec Whale Mural - Zagabria">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Gradec Whale Mural - Zagabria</div>
                         <div class="photo-description">Street art di Etienne, tra i top 10 murales mondiali</div>
@@ -65,7 +70,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder ljubljana">🐉</div>
+                    <div class="photo-placeholder ljubljana">
+                        <img src="https://picsum.photos/seed/ljubljana1/400/300" alt="Ponte dei Draghi - Lubiana">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Ponte dei Draghi - Lubiana</div>
                         <div class="photo-description">Quattro draghi in bronzo, simbolo della città</div>
@@ -75,7 +82,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder ljubljana">🌉</div>
+                    <div class="photo-placeholder ljubljana">
+                        <img src="https://picsum.photos/seed/ljubljana2/400/300" alt="Triplo Ponte - Lubiana">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Triplo Ponte - Lubiana</div>
                         <div class="photo-description">Capolavoro di Plečnik: serve obiettivo grandangolare per tutti e
@@ -85,7 +94,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder ljubljana">🏰</div>
+                    <div class="photo-placeholder ljubljana">
+                        <img src="https://picsum.photos/seed/ljubljana3/400/300" alt="Nebotičnik Skyscraper - Lubiana">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Nebotičnik Skyscraper - Lubiana</div>
                         <div class="photo-description">Terrazza panoramica a 360° sulla città, staff friendly per
@@ -96,7 +107,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder trieste">⚓</div>
+                    <div class="photo-placeholder trieste">
+                        <img src="https://picsum.photos/seed/trieste1/400/300" alt="Piazza Unità d'Italia - Trieste">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Piazza Unità d'Italia - Trieste</div>
                         <div class="photo-description">La più grande piazza d'Europa sul mare</div>
@@ -105,7 +118,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder trieste">🏰</div>
+                    <div class="photo-placeholder trieste">
+                        <img src="https://picsum.photos/seed/trieste2/400/300" alt="Castello di Miramare - Trieste">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Castello di Miramare - Trieste</div>
                         <div class="photo-description">Castello fiabesco su scogliere adriatiche</div>
@@ -115,7 +130,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder istria">🌅</div>
+                    <div class="photo-placeholder istria">
+                        <img src="https://picsum.photos/seed/istria1/400/300" alt="Rovigno all'alba - Istria">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Rovigno all'alba - Istria</div>
                         <div class="photo-description">Case colorate veneziane riflesse nel porto</div>
@@ -125,7 +142,9 @@
                 </div>
 
                 <div class="photo-card">
-                    <div class="photo-placeholder istria">🏛️</div>
+                    <div class="photo-placeholder istria">
+                        <img src="https://picsum.photos/seed/istria2/400/300" alt="Anfiteatro di Pola - Istria">
+                    </div>
                     <div class="photo-info">
                         <div class="photo-title">Anfiteatro di Pola - Istria</div>
                         <div class="photo-description">Uno dei 6 anfiteatri romani più grandi al mondo</div>
@@ -140,6 +159,10 @@
         <div id="phrases" class="tab-content">
             <h2>🗣️ Traduttore - Frasi Essenziali</h2>
             <p>Le frasi più utili in croato, sloveno e inglese per il tuo viaggio</p>
+
+            <div class="search-container">
+                <input type="text" id="phrase-search" placeholder="Cerca una frase..." aria-label="Cerca una frase">
+            </div>
 
             <div class="phrase-categories">
                 <div class="phrase-category">
@@ -359,105 +382,138 @@
                     luglio 2025.</div>
             </div>
 
-            <div class="phrase-category">
-                <h3>🏰 Zagabria - Cattedrale Chiusa</h3>
-                <div style="padding: 1rem; background: #fff3cd; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Situazione:</strong> La Cattedrale di Zagabria rimane chiusa ai visitatori per
-                        restauri post-terremoto del 2020.</p>
-                    <p><strong>Aggiornamento 2025:</strong> Possibile riapertura parziale per la Messa di Natale
-                        2025, ma il restauro completo richiederà diversi anni.</p>
-                    <p><strong>Alternative:</strong> Vista esterna delle guglie gotiche + Chiesa di San Marco
-                        (aperta durante le messe) + Museo delle Relazioni Interrotte</p>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">🚧</span>
+                        <h3>Zagabria - Cattedrale Chiusa</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Situazione:</strong> La Cattedrale di Zagabria rimane chiusa ai visitatori per
+                            restauri post-terremoto del 2020.</p>
+                        <p><strong>Aggiornamento 2025:</strong> Possibile riapertura parziale per la Messa di Natale
+                            2025, ma il restauro completo richiederà diversi anni.</p>
+                        <p><strong>Alternative:</strong> Vista esterna delle guglie gotiche + Chiesa di San Marco
+                            (aperta durante le messe) + Museo delle Relazioni Interrotte</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">🛂</span>
+                        <h3>Controlli Frontiera Slovenia-Croazia</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Novità 2025:</strong> La Slovenia ha esteso i controlli interni alle frontiere con la
+                            Croazia fino a giugno 2025.</p>
+                        <p><strong>Cosa significa:</strong> Controlli passaporti anche se entrambi paesi UE. Documenti
+                            necessari: passaporto o carta d'identità UE.</p>
+                        <p><strong>Tempo extra:</strong> Prevedi 15-30 minuti aggiuntivi per attraversamenti di
+                            frontiera.</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">🚗</span>
+                        <h3>Vignetta Slovenia & Auto a Noleggio</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Costi 2025:</strong></p>
+                        <ul>
+                            <li>Vignetta settimanale: €16</li>
+                            <li>Vignetta mensile: €32</li>
+                        </ul>
+                        <p><strong>Acquisto:</strong> Solo online su evinjeta.dars.si (collegata alla targa)</p>
+                        <p><strong>Multa senza vignetta:</strong> €300-800</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">💶</span>
+                        <h3>Valuta Unificata</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Buone notizie!</strong> La Croazia ha adottato l'Euro nel gennaio 2023.</p>
+                        <p><strong>Vantaggi:</strong> Tutti e tre i paesi (Croazia, Slovenia, Italia) usano EUR - niente
+                            cambi!</p>
+                        <p><strong>Carte:</strong> Carte contactless accettate ovunque nelle città principali</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">📱</span>
+                        <h3>App Utili per il Viaggio</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Trasporti:</strong> ZET Mobile (Zagabria), Urbana (Lubiana), TPT (Trieste)</p>
+                        <p><strong>Traduzione:</strong> Google Translate con fotocamera</p>
+                        <p><strong>Mappe offline:</strong> Maps.me o Google Maps (download)</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">☀️</span>
+                        <h3>Meteo Agosto-Settembre</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Temperature medie:</strong> 23-30°C</p>
+                        <p><strong>Cosa portare:</strong> Giacca leggera per serate, scarpe comode per ciottoli</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-header">
+                        <span class="info-icon">🆘</span>
+                        <h3>Numeri di Emergenza</h3>
+                    </div>
+                    <div class="info-card-body">
+                        <p><strong>Numero unico UE:</strong> 112 (tutti i paesi)</p>
+                        <p><strong>Croazia:</strong> Polizia 192, Ambulanza 194</p>
+                        <p><strong>Slovenia:</strong> Polizia 113, Ambulanza 112</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BUDGET TAB -->
+        <div id="budget" class="tab-content">
+            <h2>💰 Gestione Budget</h2>
+            <p>Tieni traccia delle tue spese di viaggio</p>
+
+            <div class="budget-summary">
+                <h3>Riepilogo</h3>
+                <div class="budget-total">
+                    <span>Spesa Totale:</span>
+                    <span id="total-expenses">€0.00</span>
                 </div>
             </div>
 
-            <div class="phrase-category">
-                <h3>🛂 Controlli Frontiera Slovenia-Croazia</h3>
-                <div style="padding: 1rem; background: #e3f2fd; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Novità 2025:</strong> La Slovenia ha esteso i controlli interni alle frontiere con la
-                        Croazia fino a giugno 2025.</p>
-                    <p><strong>Cosa significa:</strong> Controlli passaporti anche se entrambi paesi UE. Documenti
-                        necessari: passaporto o carta d'identità UE.</p>
-                    <p><strong>Tempo extra:</strong> Prevedi 15-30 minuti aggiuntivi per attraversamenti di
-                        frontiera.</p>
-                    <p><strong>Punti autorizzati:</strong> 12 valichi stradali per cittadini UE, possibili ispezioni
-                        veicoli.</p>
-                </div>
+            <div class="add-expense-form">
+                <h3>Aggiungi Spesa</h3>
+                <form id="expense-form">
+                    <input type="text" id="expense-description" placeholder="Descrizione (es. Caffè)" required>
+                    <input type="number" id="expense-amount" placeholder="Importo (€)" min="0.01" step="0.01" required>
+                    <select id="expense-category">
+                        <option value="cibo">Cibo</option>
+                        <option value="trasporti">Trasporti</option>
+                        <option value="alloggio">Alloggio</option>
+                        <option value="attivita">Attività</option>
+                        <option value="shopping">Shopping</option>
+                        <option value="altro">Altro</option>
+                    </select>
+                    <button type="submit">Aggiungi</button>
+                </form>
             </div>
 
-            <div class="phrase-category">
-                <h3>🚗 Vignetta Slovenia & Auto a Noleggio</h3>
-                <div style="padding: 1rem; background: #e8f5e8; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Costi 2025:</strong></p>
-                    <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
-                        <li>Vignetta settimanale: €16</li>
-                        <li>Vignetta mensile: €32</li>
-                        <li>Tunnel Karawanks: €8,80 (separato)</li>
-                    </ul>
-                    <p><strong>Acquisto:</strong> Solo online su evinjeta.dars.si (collegata alla targa)</p>
-                    <p><strong>Multa senza vignetta:</strong> €300-800</p>
-                    <p><strong>Cross Border Fee:</strong> Informare sempre il noleggio dell'attraversamento confini
-                    </p>
-                </div>
-            </div>
-
-            <div class="phrase-category">
-                <h3>💰 Valuta Unificata</h3>
-                <div style="padding: 1rem; background: #f8f9fa; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Buone notizie!</strong> La Croazia ha adottato l'Euro nel gennaio 2023.</p>
-                    <p><strong>Vantaggi:</strong> Tutti e tre i paesi (Croazia, Slovenia, Italia) usano EUR - niente
-                        cambi!</p>
-                    <p><strong>Carte:</strong> Carte contactless accettate ovunque nelle città principali</p>
-                    <p><strong>Contanti:</strong> Alcuni mercati locali e caffè potrebbero preferire contanti</p>
-                </div>
-            </div>
-
-            <div class="phrase-category">
-                <h3>📱 App Utili per il Viaggio</h3>
-                <div style="padding: 1rem; background: #e8f5e8; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Trasporti:</strong></p>
-                    <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
-                        <li>ZET Mobile (Zagabria) - tram e autobus</li>
-                        <li>Urbana (Lubiana) - autobus urbani</li>
-                        <li>TPT (Trieste) - trasporto pubblico locale</li>
-                    </ul>
-                    <p><strong>Traduzione:</strong> Google Translate supporta fotocamera per menu ristoranti</p>
-                    <p><strong>Mappe offline:</strong> Maps.me o Google Maps (download offline)</p>
-                </div>
-            </div>
-
-            <div class="phrase-category">
-                <h3>🌤️ Meteo Agosto-Settembre</h3>
-                <div style="padding: 1rem; background: #fff3cd; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Temperature medie:</strong></p>
-                    <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
-                        <li>Zagabria: 25-28°C (possibili temporali pomeridiani)</li>
-                        <li>Lubiana: 23-26°C (fresco la sera)</li>
-                        <li>Trieste: 26-29°C (bora possibile)</li>
-                        <li>Istria: 27-30°C (ideale per mare)</li>
-                    </ul>
-                    <p><strong>Cosa portare:</strong> Giacca leggera per serate, scarpe comode per ciottoli</p>
-                </div>
-            </div>
-
-            <div class="phrase-category">
-                <h3>📞 Numeri di Emergenza</h3>
-                <div style="padding: 1rem; background: #ffebee; border-radius: 8px; margin: 1rem 0;">
-                    <p><strong>Numero unico UE:</strong> 112 (tutti i paesi)</p>
-                    <p><strong>Croazia:</strong></p>
-                    <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
-                        <li>Polizia: 192</li>
-                        <li>Pompieri: 193</li>
-                        <li>Ambulanza: 194</li>
-                    </ul>
-                    <p><strong>Slovenia:</strong></p>
-                    <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
-                        <li>Polizia: 113</li>
-                        <li>Ambulanza: 112</li>
-                    </ul>
-                    <p><strong>Italia:</strong> 112 (Carabinieri), 113 (Polizia), 115 (Pompieri), 118 (Ambulanza)
-                    </p>
-                </div>
+            <div class="expense-list-container">
+                <h3>Elenco Spese</h3>
+                <ul id="expense-list">
+                    <!-- Le spese verranno aggiunte qui dinamicamente -->
+                </ul>
             </div>
         </div>
     </div>

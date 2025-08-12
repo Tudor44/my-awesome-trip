@@ -19,7 +19,6 @@ Visit the live app: [https://tudor44.github.io/my-awesome-trip](https://tudor44.
 - **Modular Architecture**: Clean ES6 modules for maintainability
 - **CSS Variables**: Centralized theming system
 - **LocalStorage**: Automatic progress saving
-- **Docker Support**: Easy local development
 - **PWA Ready**: Foundation for Progressive Web App features
 
 ## 📱 Usage
@@ -37,21 +36,20 @@ Visit the live app: [https://tudor44.github.io/my-awesome-trip](https://tudor44.
 
 ## 🏗️ Development
 
-### Local Development with Docker
+This is a static web application that doesn't require a build process or a local server.
 
-```bash
-# Start the app
-make up
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/tudor44/my-awesome-trip.git
+   ```
+2. **Navigate to the directory:**
+   ```bash
+   cd my-awesome-trip
+   ```
+3. **Open `index.html` in your browser:**
+   - Simply open the `index.html` file in any modern web browser.
 
-# Development server with hot reload
-make dev
-
-# View logs
-make logs
-
-# Stop the app
-make down
-```
+That's it! The application will run directly in your browser.
 
 ## 🎯 Roadmap
 
