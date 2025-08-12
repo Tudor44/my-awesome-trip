@@ -7,6 +7,8 @@ import TabManager from './modules/tabs.js';
 import ActivityManager from './modules/activities.js';
 import ItineraryRenderer from './modules/itineraryRenderer.js';
 import Storage from './modules/storage.js';
+import PhraseSearch from './modules/phraseSearch.js';
+import BudgetManager from './modules/budget.js';
 
 class TravelApp {
     constructor() {
@@ -62,6 +64,13 @@ class TravelApp {
         this.modules.activities = ActivityManager;
         ActivityManager.init();
 
+        // Initialize phrase search
+        this.modules.phraseSearch = PhraseSearch;
+        PhraseSearch.init();
+
+        // Initialize budget manager
+        this.modules.budget = BudgetManager;
+        BudgetManager.init();
     }
 
     /**
@@ -115,9 +124,9 @@ class TravelApp {
      */
     handleKeyboardShortcuts(e) {
         // Ctrl/Cmd + number keys to switch tabs
-        if ((e.ctrlKey || e.metaKey) && e.key >= '1' && e.key <= '4') {
+        if ((e.ctrlKey || e.metaKey) && e.key >= '1' && e.key <= '5') {
             e.preventDefault();
-            const tabs = ['itinerary', 'photos', 'phrases', 'info'];
+            const tabs = ['itinerary', 'photos', 'phrases', 'info', 'budget'];
             const tabIndex = parseInt(e.key) - 1;
             if (tabs[tabIndex]) {
                 TabManager.showTab(tabs[tabIndex]);

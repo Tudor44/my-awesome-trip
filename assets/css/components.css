@@ -1,12 +1,16 @@
 /* Header styles */
 .header {
-    background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-blue) 100%);
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://picsum.photos/seed/travel/1200/400');
+    background-size: cover;
+    background-position: center;
     color: var(--white);
-    padding: var(--spacing-xl);
+    padding: var(--spacing-xxl) var(--spacing-xl);
     border-radius: var(--border-radius-xl);
     margin-bottom: var(--spacing-xl);
     text-align: center;
     box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
 }
 
 .header h1 {
@@ -246,13 +250,19 @@ input[type="checkbox"].activity-checkbox:checked::before {
 
 .photo-placeholder {
     height: 200px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white);
-    font-size: 3rem;
     position: relative;
+    overflow: hidden; /* This will contain the image within the rounded corners of the parent */
+}
+
+.photo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This will make the image cover the container without distortion */
+    transition: transform var(--transition-base);
+}
+
+.photo-card:hover .photo-placeholder img {
+    transform: scale(1.05); /* Add a subtle zoom effect on hover */
 }
 
 .photo-placeholder.zagreb {
@@ -489,4 +499,166 @@ input[type="checkbox"].activity-checkbox:checked::before {
     padding: var(--spacing-md);
     border-radius: var(--border-radius-sm);
     margin-top: var(--spacing-sm);
+}
+
+/* Phrase search */
+.search-container {
+    margin-bottom: var(--spacing-lg);
+    position: relative;
+}
+
+#phrase-search {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 1px solid var(--border-gray);
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-base);
+    padding-left: 40px; /* Make space for icon */
+    transition: all var(--transition-base);
+}
+
+#phrase-search:focus {
+    outline: none;
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 3px rgba(120, 162, 47, 0.2);
+}
+
+.search-container::before {
+    content: '🔍';
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--medium-gray);
+}
+
+/* Info Tab */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.info-card {
+    background: var(--light-gray);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+    border-left: 5px solid var(--primary-blue);
+}
+
+.info-card-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.info-icon {
+    font-size: 1.5rem;
+}
+
+.info-card h3 {
+    font-size: var(--font-size-lg);
+    margin: 0;
+    color: var(--primary-blue);
+}
+
+.info-card-body p {
+    margin-bottom: var(--spacing-sm);
+}
+
+.info-card-body ul {
+    padding-left: 20px;
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Budget Tab */
+.budget-summary, .add-expense-form, .expense-list-container {
+    background: var(--light-gray);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.budget-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--font-size-lg);
+    font-weight: bold;
+    color: var(--primary-green);
+}
+
+#expense-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+#expense-form input, #expense-form select {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 1px solid var(--border-gray);
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-base);
+}
+
+#expense-form button {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-radius: var(--border-radius-md);
+    background: var(--primary-blue);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background var(--transition-base);
+}
+
+#expense-form button:hover {
+    background: #005a8c;
+}
+
+#expense-list {
+    list-style: none;
+    padding: 0;
+}
+
+#expense-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--border-gray);
+}
+
+#expense-list li:last-child {
+    border-bottom: none;
+}
+
+.expense-item-details {
+    flex-grow: 1;
+}
+
+.expense-item-description {
+    font-weight: bold;
+}
+
+.expense-item-category {
+    font-size: var(--font-size-sm);
+    color: var(--medium-gray);
+    text-transform: capitalize;
+}
+
+.expense-item-amount {
+    font-weight: bold;
+    color: var(--danger);
+}
+
+.delete-expense-btn {
+    background: none;
+    border: none;
+    color: var(--danger);
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-left: var(--spacing-md);
 }
